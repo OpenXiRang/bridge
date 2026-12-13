@@ -2,6 +2,7 @@ name: bridge
 version: 0.1.0
 spec: '2.0'
 kind: library
+layer: L3b
 lang:
 - bsv
 - bh
@@ -12,13 +13,6 @@ identity:
     compliance monitors.
   category: infrastructure
   maturity: formal
-deps:
-  xrabi: ^0.1
-  amba: ^0.1
-  tilelink: ^0.1
-  wishbone: ^0.1
-  obi: ^0.1
-  avalon: ^0.1
 params:
   aw:
     type: choice
@@ -37,3 +31,10 @@ test:
   noarea:
   - aw
   - dw
+deps:
+  xrabi: ^0.1
+  amba: ^0.1
+  tilelink: ^0.1
+  wishbone: ^0.1
+  obi: ^0.1
+  avalon: ^0.1
