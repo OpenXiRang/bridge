@@ -8,7 +8,7 @@
 <a href="LICENSE-APACHE"><img alt="Apache-2.0" src="https://img.shields.io/badge/Apache--2.0-6D8CB5?style=flat-square"></a>
 <a href="LICENSE-MULAN"><img alt="MulanPSL-2.0" src="https://img.shields.io/badge/MulanPSL--2.0-8FC6D6?style=flat-square"></a>
 
-<sub>Bidirectional APB4, AXI4-Lite, TL-UL and Wishbone bridges plus protocol compliance monitors.</sub>
+<sub>Protocol bridges, width converters (WidthConv), burst splitters (BurstSplit), Gray async CDC bridges (BusAsyncBridge), and timeout guards.</sub>
 
 </div>
 
